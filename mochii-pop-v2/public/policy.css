@@ -1,0 +1,32 @@
+/* Mochii Pop policy pages, independent of storefront and admin. */
+.policy-page{background:#fffaf7;color:#372730;min-height:100vh;display:flex;flex-direction:column}
+.policy-shell{width:min(1120px,calc(100% - 64px));margin-inline:auto}
+.policy-header{border-bottom:1px solid #ead9df;background:#fffaf7;padding:18px 0}
+.policy-header .policy-shell,.policy-footer .policy-shell{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.policy-back{font-size:13px;font-weight:750;border:1px solid #d9bac8;border-radius:999px;padding:10px 17px}
+.policy-back:hover{background:#f9e7ed}
+.policy-breadcrumb{display:flex;gap:10px;align-items:center;color:#75636e;font-size:12px;padding:26px 0 18px}
+.policy-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.policy-intro{padding:clamp(28px,5vw,60px);background:#f9e7ed;border-radius:22px}
+.policy-intro h1{font-family:"Arial Rounded MT Bold","Avenir Next Rounded","Trebuchet MS",system-ui,sans-serif;font-weight:800;font-size:clamp(38px,5.5vw,75px);letter-spacing:-.05em;line-height:1.08;margin:14px 0}
+.policy-intro h1 span{color:#a93663}
+.policy-intro p{max-width:650px;color:#654d5b;font-size:15px;line-height:1.7}
+.policy-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;align-items:start;padding:48px 0 65px}
+.policy-toc{display:flex;flex-direction:column;gap:4px;border:1px solid #ead9df;background:#fffdfb;border-radius:16px;padding:20px;position:sticky;top:22px}
+.policy-toc h2{font:750 13px/1.4 system-ui,sans-serif;letter-spacing:0;margin-bottom:12px}
+.policy-toc a{font-size:12px;color:#6c4659;padding:8px 0;border-bottom:1px solid #f2e5ea;line-height:1.4}
+.policy-toc a:last-child{border:0}
+.policy-toc a:hover{text-decoration:underline}
+.policy-content section{padding:0 0 24px;margin:0 0 25px;border-bottom:1px solid #ead9df;scroll-margin-top:25px}
+.policy-num{display:block;font-size:11px;color:#a93663;font-weight:750;letter-spacing:1.5px;margin-bottom:6px}
+.policy-content h2{font:700 clamp(19px,2.1vw,25px)/1.25 system-ui,sans-serif;letter-spacing:-.025em;margin:0 0 12px}
+.policy-content p{color:#69545f;font-size:15px;line-height:1.8}
+.policy-help{background:#f9e7ed;border-radius:18px;padding:28px;margin-top:32px}
+.policy-help h2{margin-top:9px}
+.policy-help .button{margin:15px 0 6px}
+.policy-help .policy-contact{font-size:12px}
+.policy-footer{margin-top:auto;padding:26px 0;background:#372730;color:#fff8f7}
+.policy-footer .policy-shell{font-size:12px;flex-wrap:wrap}
+.policy-footer .policy-shell div{display:flex;gap:18px;flex-wrap:wrap}
+.policy-footer a:hover{text-decoration:underline}
+@media(max-width:740px){.policy-shell{width:calc(100% - 30px)}.policy-header{padding:13px 0}.policy-header .brand{font-size:24px}.policy-back{font-size:11px;padding:8px 12px}.policy-layout{grid-template-columns:1fr;gap:25px;padding:25px 0 40px}.policy-toc{position:static;padding:17px}.policy-intro{padding:25px 21px;border-radius:16px}.policy-intro p,.policy-content p{font-size:14px}.policy-help{padding:22px}.policy-breadcrumb{padding-top:20px}.policy-footer .policy-shell{gap:12px}}
