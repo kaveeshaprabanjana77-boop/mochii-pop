@@ -1,0 +1,1 @@
+(()=>{const m=document.getElementById('mochiiCompanion'),b=document.getElementById('mochiiDismiss');if(!m||!b)return;try{m.hidden=sessionStorage.getItem('mochii-mascot-hidden')==='1'}catch{}b.addEventListener('click',()=>{m.hidden=true;try{sessionStorage.setItem('mochii-mascot-hidden','1')}catch{}})})();
