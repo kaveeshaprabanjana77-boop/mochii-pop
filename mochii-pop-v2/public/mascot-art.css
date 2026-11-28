@@ -1,0 +1,7 @@
+/* Mascot artwork panels: preserve original collection links and responsive text. */
+.store-v3 .collection-card img[data-art-ready]{mix-blend-mode:normal;object-fit:contain;object-position:center;min-width:0;width:100%;height:100%;max-height:245px}
+.store-v3 .case-collection:has(img[data-art-ready]){background:linear-gradient(110deg,#f8e6ed 0%,#fbd9e7 100%)}
+.store-v3 .accessory-collection:has(img[data-art-ready]){background:linear-gradient(110deg,#eee8f6 0%,#e5d2f0 100%)}
+.store-v3 .banner-picture:has(img[data-art-ready]){background:#fbd3df}
+.store-v3 .banner-picture img[data-art-ready]{width:100%;height:auto;object-fit:contain}
+@media(max-width:700px){.store-v3 .collection-card img[data-art-ready]{height:auto;aspect-ratio:1.7;max-height:160px;object-fit:contain}}
