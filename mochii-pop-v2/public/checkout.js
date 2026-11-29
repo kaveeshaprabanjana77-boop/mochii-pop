@@ -17,7 +17,7 @@
    catalog=new Map(rows.map(p=>[p.id,p]));
    cart=raw.filter(x=>x&&typeof x.id==='string'&&typeof x.variant==='string'&&x.variant.length<=90&&Number.isInteger(x.qty)&&x.qty>=1&&x.qty<=99);
    const counts=new Map();for(const x of cart)counts.set(x.id,(counts.get(x.id)||0)+x.qty);
-   const invalid=cart.length!==raw.length||cart.length>20||cart.some(x=>{const p=catalog.get(x.id);return !p||!MochiiStyles.valid(p,x)||p.status==='soldout'||(p.stock!=null&&counts.get(x.id)>p.stock)||((p.category==='cases'||p.model)&&!window.MOCHII_IPHONE_MODELS.includes(x.variant))||((p.variant)&&!x.variant.trim())});
+   const invalid=cart.length!==raw.length||cart.length>20||cart.some(x=>{const p=catalog.get(x.id);return !p||!MochiiStyles.valid(p,x)||!MochiiSizes.valid(p,x.variant)||p.status==='soldout'||(p.stock!=null&&counts.get(x.id)>p.stock)||((p.category==='cases'||p.model)&&!window.MOCHII_IPHONE_MODELS.includes(x.variant))||((p.variant)&&!x.variant.trim())});
    if(invalid){unavailable('Your bag needs a quick update','One or more items or quantities are no longer available. Return to the shop and check your bag before continuing.');return}
    $('summaryItems').innerHTML=cart.map(x=>{const p=catalog.get(x.id);return `<article class="co-item"><div class="co-img"><img src="${esc(MochiiStyles.image(p,x))}" alt="${esc(p.name)}"><b>${x.qty}</b></div><div><h3>${esc(p.name)}</h3><p>${esc(MochiiStyles.label(p,x)||'Standard option')}</p>${p.illustrative!==false?'<p>Illustrative preview</p>':''}</div><strong>${money(MochiiStyles.price(p,x)*x.qty)}</strong></article>`}).join('');
    const count=cart.reduce((s,x)=>s+x.qty,0),total=cart.reduce((s,x)=>s+MochiiStyles.price(catalog.get(x.id),x)*x.qty,0);
