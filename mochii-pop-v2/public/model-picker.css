@@ -1,0 +1,20 @@
+/* Mochii Pop signature model picker */
+.signature-store #productDialog.mp-phone-dialog{width:min(1000px,calc(100% - 32px));max-height:92dvh;padding:30px}
+.signature-store .mp-phone-detail{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:start}
+.signature-store .mp-phone-detail .detail-image{object-fit:contain;max-height:540px;background:var(--mp-milk);border-radius:16px}
+.signature-store .mp-model-picker{border:0;margin:18px 0 10px;padding:0;min-width:0}
+.signature-store .mp-model-picker legend{font-size:15px;font-weight:900;color:var(--mp-cocoa);padding:0;margin-bottom:5px}
+.signature-store .mp-model-picker .mp-model-help{font-size:12px;color:var(--mp-dust);margin:0 0 12px;line-height:1.45}
+.signature-store .mp-model-scroll{max-height:255px;overflow:auto;overscroll-behavior:contain;padding:3px 5px 5px 3px;scrollbar-width:thin;scrollbar-color:var(--mp-pink) transparent}
+.signature-store .mp-model-group{margin-bottom:11px}
+.signature-store .mp-model-group>p{font-size:10px;text-transform:uppercase;letter-spacing:1px;font-weight:900;color:var(--mp-berry);margin:0 0 5px}
+.signature-store .mp-model-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.signature-store .detail-form label.mp-model-option{display:block;position:relative;margin:0;cursor:pointer;min-width:0}
+.signature-store .mp-model-option input{position:absolute;opacity:0;width:1px;height:1px}
+.signature-store .mp-model-option span{display:flex;align-items:center;justify-content:center;min-height:42px;height:100%;padding:7px 5px;border:1px solid var(--mp-border);border-radius:9px;background:#fff;color:var(--mp-cocoa);font-size:11px;font-weight:800;text-align:center;line-height:1.2}
+.signature-store .mp-model-option:hover span{background:var(--mp-blush);border-color:var(--mp-berry)}
+.signature-store .mp-model-option input:checked+span{background:var(--mp-blush);border-color:var(--mp-berry);color:var(--mp-berry);box-shadow:inset 0 0 0 1px var(--mp-berry)}
+.signature-store .mp-model-option input:focus-visible+span{outline:2px solid var(--mp-berry);outline-offset:2px}
+.signature-store .mp-model-picker .mp-model-selection{font-size:12px;font-weight:850;color:var(--mp-berry);margin:9px 0 0;min-height:18px}
+@media(max-width:700px){.signature-store #productDialog.mp-phone-dialog{width:calc(100% - 18px);padding:18px;max-height:92dvh}.signature-store .mp-phone-detail{grid-template-columns:1fr;gap:14px}.signature-store .mp-phone-detail .detail-image{max-height:230px}.signature-store .mp-model-scroll{max-height:230px}.signature-store .mp-model-option span{min-height:44px}}
+@media(max-width:360px){.signature-store .mp-model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
