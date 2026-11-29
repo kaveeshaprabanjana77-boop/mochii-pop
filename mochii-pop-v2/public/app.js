@@ -32,6 +32,7 @@ function showProduct(id){
   if(existing){if(existing.qty>=99){toast('Maximum 99 per option.');return}existing.qty++}else cart.push({id,variant,qty:1});
   syncCart();$('productDialog').close();openDialog('cartDialog');toast('Added to your little bag ♡')
  });
+ window.MochiiDetails.mount($('productDetail'),p);
  openDialog('productDialog')
 }
 function syncCart(){save('mochii-cart-v1',cart);const count=cart.reduce((n,x)=>n+x.qty,0);$('bagCount').textContent=count;if($('dockCount'))$('dockCount').textContent=count;renderCart()}
