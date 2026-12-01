@@ -19,7 +19,9 @@
    const counts=new Map();for(const x of cart)counts.set(x.id,(counts.get(x.id)||0)+x.qty);
    const invalid=cart.length!==raw.length||cart.length>20||cart.some(x=>{const p=catalog.get(x.id);return !p||!MochiiStyles.valid(p,x)||!MochiiSizes.valid(p,x.variant)||p.status==='soldout'||(p.stock!=null&&counts.get(x.id)>p.stock)||((p.category==='cases'||p.model)&&!window.MOCHII_IPHONE_MODELS.includes(x.variant))||((p.variant)&&!x.variant.trim())});
    if(invalid){unavailable('Your bag needs a quick update','One or more items or quantities are no longer available. Return to the shop and check your bag before continuing.');return}
-   $('summaryItems').innerHTML=cart.map(x=>{const p=catalog.get(x.id);return `<article class="co-item"><div class="co-img"><img src="${esc(MochiiStyles.image(p,x))}" alt="${esc(p.name)}"><b>${x.qty}</b></div><div><h3>${esc(p.name)}</h3><p>${esc(MochiiStyles.label(p,x)||'Standard option')}</p>${p.illustrative!==false?'<p>Illustrative preview</p>':''}</div><strong>${money(MochiiStyles.price(p,x)*x.qty)}</strong></article>`}).join('');
+   $('summaryItems').innerHTML=cart.map(x=>{const p=catalog.get(x.id);return `<article class="co-item"><div class="co-img"><img src="${esc(MochiiStyles.image(p,x))}" alt="${esc(p.name)}"><b>${x.qty}</b></div><div><h3>${esc(p.name)}</h3><p>${esc(MochiiStyles.label(p,x)||'Standard option')}</p>${x.gift?`<p class="gift-line">♡ Gift box ${esc(String(x.gift.id||'').slice(-6))} · ${esc(x.gift.wrap)}</p>`:''}${p.illustrative!==false?'<p>Illustrative preview</p>':''}</div><strong>${money(MochiiStyles.price(p,x)*x.qty)}</strong></article>`}).join('');
+   const gifts=Array.from(new Map(cart.filter(x=>x.gift).map(x=>[x.gift.id,x.gift])).values());
+   $('giftSummary').hidden=!gifts.length;$('giftSummary').innerHTML=gifts.map(g=>'<div><strong>Gift box '+esc(String(g.id).slice(-6))+' · '+esc(g.occasion)+'</strong><p>Wrapping: '+esc(g.wrap)+'</p>'+(g.message?'<p>Card: '+esc(g.message)+'</p>':'')+'</div>').join('')+(gifts.length?'<p>Packaging charge to be confirmed before payment.</p>':'');
    const count=cart.reduce((s,x)=>s+x.qty,0),total=cart.reduce((s,x)=>s+MochiiStyles.price(catalog.get(x.id),x)*x.qty,0);
    $('summaryCount').textContent=count+' '+(count===1?'item':'items');$('subtotal').textContent=money(total);$('grandTotal').textContent=format(total);$('formError').hidden=true;state('checkoutLayout');
   }catch(e){unavailable('Checkout is temporarily unavailable','We could not check your shopping bag. Please try again or contact us on WhatsApp.',true)}finally{loading=false}
@@ -34,7 +36,7 @@
   busy=true;const btn=$('placeOrder');btn.disabled=true;btn.textContent='Saving your request…';$('formError').hidden=true;
   try{
    const submitted=JSON.stringify(cart);
-   const r=await cloud.order({customer:{name,phone,address:g('address'),city:g('city'),postal:g('postal'),notes:g('notes')},cart:cart.map(({id,qty,variant,style_id})=>({id,qty,variant,style_id}))});
+   const r=await cloud.order({customer:{name,phone,address:g('address'),city:g('city'),postal:g('postal'),notes:g('notes')},cart:cart.map(({id,qty,variant,style_id,gift})=>({id,qty,variant,style_id,gift}))});
    if(!r||typeof r.id!=='string'||!Number.isFinite(Number(r.subtotal)))throw Error('Order response could not be verified.');
    try{if(JSON.stringify(read())===submitted)localStorage.removeItem(key)}catch{}
    e.currentTarget.reset();$('orderReference').textContent=r.id;$('confirmedSubtotal').textContent='Products subtotal: '+money(r.subtotal)+' + delivery to be confirmed';
@@ -42,7 +44,7 @@
    cart=[];state('success');window.scrollTo({top:0,behavior:'instant'});
   }catch(err){
    const msg=String(err?.message||'');
-   if(/^(Invalid order|Invalid cart size|Invalid delivery details|Invalid quantity|Product or option unavailable|Not enough stock)$/.test(msg)){error(msg+'. Please check your details or return to the shop.')}
+   if(/^(Invalid order|Invalid cart size|Invalid delivery details|Invalid quantity|Product or option unavailable|Not enough stock|Invalid gift box)(?: \(HTTP \d+\))?$/.test(msg)){error(msg+'. Please check your details or return to the shop.')}
    else{ambiguous=true;error('We could not verify whether your request was saved. Please contact Mochii Pop on WhatsApp before trying again, to avoid duplicate orders.')}
   }finally{busy=false;btn.disabled=ambiguous;btn.textContent=ambiguous?'Contact us before retrying':'Place order request ↗'}
  });
