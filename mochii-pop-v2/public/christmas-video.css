@@ -1,0 +1,8 @@
+/* Christmas campaign videos — preserve accessible image fallback. */
+.christmas-season.signature-store .banner-picture.xmas-about-media{position:relative;isolation:isolate;overflow:hidden;min-height:260px;aspect-ratio:16/9;align-self:stretch}
+.christmas-season .xmas-about-media>img{width:100%;height:100%;object-fit:contain}
+.christmas-season .xmas-about-media>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#f8cadc}
+.christmas-season .xmas-about-media>video[hidden],.christmas-season .xmas-about-media>button[hidden]{display:none!important}
+.christmas-season .xmas-about-media>button{position:absolute;z-index:2;right:12px;bottom:12px;padding:8px 12px;border:1px solid #fff9fb9c;border-radius:8px;background:#3e2435d9;color:white;font:800 11px var(--mp-body, sans-serif);cursor:pointer}
+.christmas-season .xmas-about-media>button:focus-visible{outline:2px solid white;outline-offset:3px}
+@media(max-width:850px){.christmas-season.signature-store .banner-picture.xmas-about-media{min-height:0;width:100%;aspect-ratio:16/9}}
