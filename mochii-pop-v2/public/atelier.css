@@ -1,0 +1,173 @@
+/* Mochii Pop Atelier / v12. Independent storefront layout; shared retail typography. */
+body.atelier-v12{--a-ink:#292328;--a-paper:#fdfbf8;--a-pink:#f8cadc;--a-accent:#a62c59;--a-muted:#6e6269;--a-rule:#ded6d5;--a-display:"Newsreader",Georgia,serif;--a-body:"DM Sans",Arial,sans-serif;--mp-pink:var(--a-pink);--mp-berry:var(--a-accent);--mp-milk:var(--a-paper);--mp-cocoa:var(--a-ink);--mp-dust:var(--a-muted);--mp-border:var(--a-rule);--mp-blush:#f8e9ed;--mp-lavender:#e9e1f7;--mp-display:var(--a-display);--mp-body:var(--a-body);--ink:var(--a-ink);--muted:var(--a-muted);--pink:var(--a-accent);--pink-dark:var(--a-accent);--line:var(--a-rule);--cream:var(--a-paper);--paper:var(--a-paper);--soft:#f8e9ed;--gift-ink:var(--a-ink);--gift-milk:var(--a-paper);--gift-berry:var(--a-accent);--gift-line:var(--a-rule);font:15px/1.55 var(--a-body);background:var(--a-paper);color:var(--a-ink)}
+.atelier-v12 *, .atelier-v12 *::before,.atelier-v12 *::after{box-sizing:border-box}
+body.atelier-v12 :is(h1,h2){font-family:var(--a-display);font-weight:400;letter-spacing:-.035em;line-height:1.03}body.atelier-v12 :is(h1,h2) em{font-weight:400;font-style:italic;color:var(--a-accent)}
+body.atelier-v12 :is(button,input,select,textarea){font-family:var(--a-body)}
+body.atelier-v12 :is(a,button,input,textarea,select,summary):focus-visible{outline:2px solid var(--a-accent);outline-offset:4px}
+body.atelier-v12 .eyebrow{font-family:var(--a-body);font-size:10px;letter-spacing:1.7px;font-weight:700;color:var(--a-accent);text-transform:uppercase}
+body.atelier-v12 .button{border-radius:2px;min-height:46px;padding:12px 20px;font-weight:600;box-shadow:none;font-size:13px;transform:none}
+body.atelier-v12 .primary{background:var(--a-ink);color:white;border:1px solid var(--a-ink)}
+body.atelier-v12 .primary:hover{background:var(--a-accent);border-color:var(--a-accent)}
+body.atelier-v12 .secondary{background:transparent;border:1px solid var(--a-ink);color:var(--a-ink)}
+body.atelier-v12 .secondary:hover{background:#f8e9ed}
+body.atelier-v12 :is(input,select,textarea):not([type=checkbox]):not([type=radio]){border-radius:2px;border-color:var(--a-rule)}
+body.atelier-v12 .brand,body.atelier-v12 .co-brand,body.atelier-v12 .gift-brand{font-family:var(--a-display);font-weight:600;font-size:32px;letter-spacing:-1.7px;line-height:1}
+.atelier-v12 .brand-mark{background:transparent;color:var(--a-accent);width:25px;height:29px;font-size:25px;border-radius:0;transform:none}
+.atelier-v12 .brand small{font:600 8px/1.2 var(--a-body);letter-spacing:2px;margin-top:5px}
+body.atelier-v12 .brand-pop{color:var(--a-accent)}
+/* Storefront: masthead, uncropped 16:9 campaign and quiet utility bar. */
+.atelier-v12.signature-store .shell{width:min(1440px,calc(100% - 96px));margin-inline:auto}
+.atelier-v12.signature-store .xmas-announcement{display:flex;align-items:center;justify-content:center;gap:12px;background:#51283c;color:#fffaf8;padding:9px 16px;font-size:11px;letter-spacing:.15px;font-weight:500}
+.atelier-v12 .xmas-announcement>span{margin:0;color:#f8cadc}
+.atelier-v12 .xmas-snow-toggle{margin:0;padding:2px 8px;line-height:1.5;font-size:10px}
+.atelier-v12.signature-store .header{position:sticky;top:0;z-index:8;background:var(--a-paper);color:var(--a-ink);border-bottom:1px solid var(--a-rule);backdrop-filter:none}
+.atelier-v12.signature-store .nav{min-height:78px;display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center}
+.atelier-v12.signature-store .nav nav{display:flex;gap:clamp(16px,2.4vw,35px);font-size:13px;align-items:center;font-weight:500;color:var(--a-ink);white-space:nowrap}
+.atelier-v12.signature-store .nav nav a{padding-block:6px;border-bottom:1px solid transparent}
+.atelier-v12.signature-store .nav nav a:hover{border-color:var(--a-accent)}
+.atelier-v12.signature-store .nav-actions{justify-self:end;gap:8px}
+.atelier-v12.signature-store .icon-button,.atelier-v12.signature-store .bag-button{border:0;border-radius:0;padding:9px;min-width:40px;min-height:40px;background:transparent}
+.atelier-v12.signature-store .bag-button b{background:var(--a-ink);color:white;width:21px;height:21px}
+.atelier-v12.signature-store .hero.campaign-hero{position:relative;isolation:isolate;width:100%;max-width:none;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:0;padding:0;margin:0;min-height:0;background:#f4e9e5;border-bottom:1px solid var(--a-rule);align-items:stretch}
+.atelier-v12 .hero-film{grid-column:2;grid-row:1;position:relative;min-width:0;display:flex;align-items:center;background:#f8cadc;overflow:hidden}
+.atelier-v12 .hero-film video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block}
+.atelier-v12 .hero-copy{grid-column:1;grid-row:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(28px,5vw,85px);min-width:0;color:var(--a-ink)}
+.atelier-v12 .hero-copy h1{font-family:var(--a-display);font-size:clamp(45px,5.5vw,92px);letter-spacing:-.055em;font-weight:400;line-height:.96;margin:22px 0 16px}
+.atelier-v12 .hero-copy h1 span{font-style:italic;color:var(--a-accent)}
+.atelier-v12 .hero-copy .xmas-hero-sub{color:var(--a-muted);font-size:clamp(13px,1.2vw,17px);text-shadow:none;line-height:1.65;margin:0;max-width:34ch}
+.atelier-rule{width:22px;height:1px;background:currentColor;display:inline-block}
+.atelier-v12 .hero-actions{margin-top:24px;gap:9px;align-items:start;flex-wrap:wrap}
+.atelier-v12 .hero-actions .button{white-space:normal;text-align:center}
+.atelier-v12 .film-toggle{position:absolute;right:12px;bottom:12px;z-index:2;background:#292328b9;color:white;border:1px solid #ffffff80;font-size:10px;padding:8px 12px}
+.atelier-v12 .film-toggle[hidden]{display:none}
+.atelier-v12 .signature-perks{border-bottom:1px solid var(--a-rule)}
+.atelier-v12 .signature-perks .benefits{background:none;border:0;border-radius:0;padding:14px 0;gap:0}
+.atelier-v12 .benefit-icon,.atelier-v12 .benefit-icon.blue,.atelier-v12 .benefit-icon.lilac{background:none;color:var(--a-accent);width:29px;height:29px;border-radius:0}
+.atelier-v12 .benefits strong{font-size:12px;font-weight:600}.atelier-v12 .benefits small{font-size:10px}
+/* Category features are editorial image panels, not a deck of cards. */
+.atelier-v12.signature-store .collection-nav{padding:56px 0 0}
+.atelier-v12 .collection-heading,.atelier-v12 .section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+.atelier-v12 .collection-heading h2,.atelier-v12 .section-heading h2{font-size:clamp(35px,4vw,61px);margin:8px 0 0}
+.atelier-v12 .collection-heading h2 span{font-style:italic;color:var(--a-accent)}
+.atelier-v12 .signature-link,.atelier-v12 .text-link{font-size:12px;font-weight:600;text-decoration:underline;text-underline-offset:4px;color:var(--a-ink)}
+.atelier-v12 .collection-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.atelier-v12.signature-store .collection-card{display:grid;grid-template-columns:1fr;grid-template-rows:auto auto;background:transparent;border:0;border-radius:0;padding:0;text-align:left;box-shadow:none;color:var(--a-ink);min-width:0;overflow:hidden}
+.atelier-v12.signature-store .collection-card img,.atelier-v12.signature-store .collection-card img[data-art-ready]{grid-row:1;width:100%;height:auto;aspect-ratio:16/9;max-height:none;object-fit:contain;background:#f3e5e7;mix-blend-mode:normal}
+.atelier-v12.signature-store .accessory-collection img{background:#eee9f2}
+.atelier-v12 .collection-label{grid-row:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;padding:16px 0;border-bottom:1px solid var(--a-rule);align-items:center}
+.atelier-v12 .collection-label>span:first-child{grid-column:1;font-size:9px;letter-spacing:1.4px;font-weight:600;color:var(--a-muted)}
+.atelier-v12 .collection-label strong{grid-column:1;font:400 clamp(25px,3vw,40px)/1.1 var(--a-display)}
+.atelier-v12 .collection-label small{grid-column:1;font-size:12px;color:var(--a-muted)}
+.atelier-v12 .collection-arrow{grid-column:2;grid-row:1/4;font-size:22px;color:var(--a-accent);align-self:center;justify-self:end}
+.atelier-v12 .collection-card:hover .collection-label strong{text-decoration:underline;text-underline-offset:4px}
+/* Catalogue: photography-first shelves with compact selection controls. */
+.atelier-v12.signature-store .section{padding-block:clamp(45px,6vw,86px)}
+.atelier-v12 .shop-tools{background:transparent;border:0;border-top:1px solid var(--a-rule);border-bottom:1px solid var(--a-rule);padding:10px 0;align-items:center;gap:12px}
+.atelier-v12 .filters{gap:18px;align-items:center}
+.atelier-v12 .chip{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--a-muted);padding:11px 0;font-size:13px;font-weight:500}
+.atelier-v12 .chip.active{background:none;color:var(--a-ink);border-color:var(--a-accent)}
+.atelier-v12 .search-wrap{gap:8px}.atelier-v12 #search,.atelier-v12 #sort{font-size:12px;background:#fff;min-height:42px}
+.atelier-v12 .result-count{font-size:12px;margin:16px 0;color:var(--a-muted)}
+.atelier-v12.signature-store .products{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 18px}
+.atelier-v12.signature-store .product{display:flex;flex-direction:column;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;overflow:visible}
+.atelier-v12 .product-media{padding:0;background:#f3efeb;overflow:hidden}
+.atelier-v12 .product-photo,.atelier-v12 .product-photo img{border-radius:0;background:#f3efeb}
+.atelier-v12 .product-photo img{aspect-ratio:4/5;object-fit:contain;transition:transform .3s}
+.atelier-v12 .product:hover img{transform:scale(1.025)}
+.atelier-v12.signature-store .product .tag{top:9px;left:9px;border-radius:0;background:var(--a-paper);color:var(--a-accent);font-size:10px;font-weight:600;padding:5px 7px;max-width:calc(100% - 57px)}
+.atelier-v12 .tag:empty{display:none}
+.atelier-v12 .wish{right:8px;top:8px;background:var(--a-paper);color:var(--a-accent);border:0;border-radius:50%;width:34px;height:34px}
+.atelier-v12 .wish.saved{background:var(--a-pink)}
+.atelier-v12 .illustration{left:9px;bottom:9px;border-radius:0;font-size:9px}
+.atelier-v12 .product-copy{padding:12px 0 0;display:flex;flex-direction:column;flex:1}
+.atelier-v12 .product-category{font-size:9px;letter-spacing:1.15px;color:var(--a-muted);font-weight:500}
+.atelier-v12 .product-copy h3{font:500 17px/1.3 var(--a-body);letter-spacing:-.25px;margin:5px 0}
+.atelier-v12 .stock{font-size:11px;line-height:1.4;margin:2px 0 10px}
+.atelier-v12 .price-row{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--a-rule);padding:8px 0 13px}
+.atelier-v12 .price{font-size:17px;font-weight:600;color:var(--a-ink)}
+.atelier-v12.signature-store .mini{width:auto;background:transparent;border:0;border-bottom:1px solid var(--a-accent);border-radius:0;min-height:35px;color:var(--a-accent);font-size:12px;font-weight:600;padding:5px 0}
+.atelier-v12.signature-store .mini:hover{background:transparent;color:var(--a-ink);border-color:var(--a-ink)}
+.atelier-v12 .empty{border:0;border-radius:0;background:#f3efeb}
+/* Gift feature, seasonal index and brand film. */
+.atelier-v12.signature-store .gift-home{grid-template-columns:1.1fr .9fr;margin-block:0 55px;background:#f2e1df;border:0;border-radius:0}
+.atelier-v12.signature-store .gift-home-art{min-height:330px;background:#f8cadc}
+.atelier-v12 .gift-home-art img{transform:none;border-radius:0}
+.atelier-v12 .gift-home-copy{padding:clamp(25px,5vw,65px)}
+.atelier-v12 .gift-home-copy h2{font-size:clamp(42px,5vw,72px)}
+.atelier-v12 .gift-home-copy h2 span{font-style:italic}
+.atelier-v12 .gift-home-copy p:not(.eyebrow){line-height:1.7;margin:12px 0 22px}
+.atelier-v12 .atelier-offers{display:grid;grid-template-columns:1fr 1fr;gap:38px;padding:32px 0;border-top:1px solid var(--a-rule);border-bottom:1px solid var(--a-rule);margin-block:0 60px}
+.atelier-v12 .atelier-offers h2{font-size:clamp(30px,3.3vw,50px);margin:9px 0}
+.atelier-v12 .atelier-offers p:not(.eyebrow){font-size:13px;color:var(--a-muted)}
+.atelier-offer-links{display:flex;flex-direction:column;justify-content:center}
+.atelier-offer-links a{display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--a-rule);font-size:14px;font-weight:500}
+.atelier-offer-links a:last-child{border:0}.atelier-offer-links span{color:var(--a-muted);font-size:10px}.atelier-offer-links b{color:var(--a-accent);font-size:18px}.atelier-offer-links a:hover{color:var(--a-accent)}
+.atelier-v12.signature-store .brand-banner{grid-template-columns:1.15fr .85fr;border:0;border-radius:0;background:#f1e9e6;align-items:stretch}
+.atelier-v12.christmas-season.signature-store .banner-picture.xmas-about-media{min-height:0;aspect-ratio:16/9;align-self:center;background:#f8cadc}
+.atelier-v12 .xmas-about-media>video{object-fit:contain}
+.atelier-v12 .banner-copy{display:flex;flex-direction:column;justify-content:center;align-items:start;padding:clamp(25px,4vw,65px)}
+.atelier-v12 .banner-copy h2{font-size:clamp(38px,4.5vw,65px)}.atelier-v12 .banner-copy p{font-size:14px;line-height:1.7}
+.atelier-v12 .faq{grid-template-columns:.8fr 1.2fr;gap:55px}
+.atelier-v12 .faq h2{font-size:clamp(38px,4vw,58px)}
+.atelier-v12 .faq-items{border-top:1px solid var(--a-rule)}.atelier-v12 .faq-items details{border-bottom:1px solid var(--a-rule);padding:16px 0}.atelier-v12 .faq-items summary{font-size:14px;font-weight:600}
+.atelier-v12 .signature-goodbye{background:#f4e3e7;border-top:1px solid var(--a-rule)}
+.atelier-v12 .signature-goodbye-inner{display:grid;grid-template-columns:1fr auto auto;gap:24px;align-items:center;padding-block:24px}
+.atelier-v12 .signature-goodbye h2{font-size:clamp(29px,3.5vw,51px);margin:6px 0}
+.atelier-v12 .signature-goodbye h2 span{font-style:italic;color:var(--a-accent)}
+.atelier-v12 .signature-goodbye img{width:83px;height:auto;object-fit:contain}
+.atelier-v12.signature-store footer{background:#292328;color:#fdfbf8;border:0;padding-top:45px}
+.atelier-v12 footer .brand-pop,.atelier-v12 footer .brand-mark{color:#f8cadc}
+.atelier-v12 footer .brand small,.atelier-v12 footer p,.atelier-v12 footer .plain,.atelier-v12 .footer-inner>div>a:not(.brand),.atelier-v12 .footer-bottom{color:#e2d6db}
+.atelier-v12 .footer-bottom{border-color:#64525c}
+.atelier-v12 .mochii-friend img{border-radius:8px;animation:none;box-shadow:none}.atelier-v12 .mochii-bubble{border-radius:3px;box-shadow:none}
+.atelier-v12 .float-chat{background:var(--a-accent);box-shadow:none}
+.atelier-v12 .mobile-dock{display:none}.atelier-v12 .toast{border-radius:2px}
+/* Keep functional product selectors, carts and review panels. */
+.atelier-v12.signature-store #productDialog{border:0;border-radius:2px;width:min(1000px,calc(100% - 32px));padding:30px}
+.atelier-v12 .detail-grid{align-items:start;gap:28px}.atelier-v12 .detail-image,.atelier-v12.signature-store .mp-phone-detail .detail-image{border-radius:0;object-fit:contain;background:#f3efeb;max-height:540px}
+.atelier-v12 .detail-grid h2{font-size:clamp(30px,4vw,47px)}.atelier-v12 .detail-grid .price{font:600 23px var(--a-body)}
+.atelier-v12 .detail-form :is(legend,label){font-weight:600}
+.atelier-v12 .mp-model-option span,.atelier-v12 .mp-style-option>span,.atelier-v12 .mp-size-option>span{border-radius:2px;font-weight:500}
+.atelier-v12 .mp-product-info{padding-top:12px}.atelier-v12 .mp-info-tabs{border-bottom:1px solid var(--a-rule);gap:18px}.atelier-v12 .mp-info-tabs button{border:0;border-radius:0;background:none;color:var(--a-muted);padding:12px 0;border-bottom:2px solid transparent;font-weight:600}
+.atelier-v12 .mp-info-tabs button[aria-pressed=true]{border-color:var(--a-accent);color:var(--a-ink);background:none}
+.atelier-v12 .mp-specs div,.atelier-v12 .mp-write-review{border-radius:2px}
+.atelier-v12.store-v3 #cartDialog.cart-v5{--cart-ink:var(--a-ink);--cart-pink:var(--a-accent);--cart-line:var(--a-rule);--cart-bg:var(--a-paper)}
+.atelier-v12.store-v3 .cart-v5 #cartTitle{font:400 35px/1 var(--a-display);letter-spacing:-1px}
+.atelier-v12 .cart-v5 .cart-checkout,.atelier-v12 .cart-v5 .cart-view,.atelier-v12 .cart-v5 .cart-line-photo,.atelier-v12 .cart-v5 .cart-rec-media{border-radius:2px}
+.atelier-v12 .cart-v5 .cart-line-photo,.atelier-v12 .cart-v5 .cart-rec-photo img{object-fit:contain}
+/* Other pages share the same retail language; controls retain their original IDs. */
+.atelier-v12.gift-studio .gift-header{background:var(--a-paper)}
+.atelier-v12.gift-studio .gift-hero{border:0;border-radius:0;background:#f2e1df}
+.atelier-v12.gift-studio .gift-hero h1{font-family:var(--a-display);font-weight:400;font-size:clamp(45px,6vw,86px)}
+.atelier-v12 .gift-hero h1 span{font-style:italic}.atelier-v12 .gift-hero-art img{transform:none;border-radius:0}
+.atelier-v12 .gift-steps{color:var(--a-muted);font-weight:600;border-color:var(--a-rule)}
+.atelier-v12 .gift-layout{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:38px}
+.atelier-v12 .gift-layout h2{font-size:37px}
+.atelier-v12 .gift-side{background:#fff;border:1px solid var(--a-rule);border-radius:0;box-shadow:none}
+.atelier-v12 .gift-products article{border:0;border-bottom:1px solid var(--a-rule);background:none;border-radius:0}
+.atelier-v12 .gift-photo{background:#f3efeb;padding:0}.atelier-v12 .gift-photo img{border-radius:0}
+.atelier-v12 .gift-product-copy{padding:12px 0}.atelier-v12 .gift-product-copy h3{font:500 17px/1.3 var(--a-body)}
+.atelier-v12 .gift-outline{border:0;border-bottom:1px solid var(--a-accent);border-radius:0;background:none;text-align:left;padding-left:0}
+.atelier-v12 .gift-button,.atelier-v12 .gift-preview,.atelier-v12 .gift-empty,.atelier-v12.gift-studio dialog{border-radius:2px}
+.atelier-v12 .gift-button{background:var(--a-ink);border-color:var(--a-ink);font-weight:600!important}
+.atelier-v12 .gift-preview{background:#f4e3e7}.atelier-v12 .gift-preview[data-wrap="Lavender Cloud"]{background:#e9e1f7}.atelier-v12 .gift-preview[data-wrap="Milk Cream"]{background:#fff1e6}
+.atelier-v12.checkout-page .co-summary-side{background:#f2ede8;box-shadow:100vw 0 0 100vw #f2ede8}
+.atelier-v12.checkout-page .co-intro h1,.atelier-v12.checkout-page .co-state h1{font-weight:400;font-family:var(--a-display)}
+.atelier-v12.checkout-page .co-section h2,.atelier-v12.checkout-page .co-summary-card h2{font-size:25px;font-weight:400}
+.atelier-v12 .co-section-heading>span{border-radius:0;background:#f0e4e7}
+.atelier-v12 .co-primary,.atelier-v12 .co-secondary,.atelier-v12 .co-option,.atelier-v12 .co-img,.atelier-v12 .gift-summary,.atelier-v12 .co-reference{border-radius:2px}
+.atelier-v12.checkout-page .co-primary{background:var(--a-ink);border-color:var(--a-ink);color:white}
+.atelier-v12 .policy-intro{border-radius:0;background:#f0e4e7}
+.atelier-v12 .policy-toc{border-radius:0;background:none}.atelier-v12 .policy-back,.atelier-v12 .policy-help{border-radius:2px}
+.atelier-v12 .policy-content h2{font-family:var(--a-display);font-size:29px;font-weight:400}
+.atelier-v12.signature-admin .admin{width:min(1180px,calc(100% - 48px))}
+.atelier-v12.signature-admin .admin h2{font:400 32px/1.1 var(--a-display)}
+.atelier-admin-nav{display:flex;gap:22px;flex-wrap:wrap;border-block:1px solid var(--a-rule);padding:14px 0;font-size:13px}
+.atelier-admin-nav a{text-decoration:underline;text-underline-offset:4px}
+.atelier-v12 .stat,.atelier-v12 .admin-row,.atelier-v12 .mp-admin-styles,.atelier-v12 .mp-admin-style,.atelier-v12 .mp-admin-size{border-radius:2px;box-shadow:none;border-color:var(--a-rule)}
+.atelier-v12 .admin form{max-width:100%}.atelier-v12 .admin-form{background:#fff;border:1px solid var(--a-rule);padding:24px}
+.atelier-v12 .admin #login form{max-width:440px}.atelier-v12 .admin-form label{font-size:13px}
+@media(max-width:1000px){.atelier-v12.signature-store .shell{width:calc(100% - 48px)}.atelier-v12.signature-store .nav{gap:10px}.atelier-v12.signature-store .nav nav{gap:12px;font-size:11px}.atelier-v12 .hero-copy{padding:30px}.atelier-v12 .hero-copy h1{font-size:clamp(43px,5.7vw,65px)}.atelier-v12 .hero-actions .button{font-size:12px;padding:10px 13px}.atelier-v12.signature-store .products{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.atelier-v12.signature-store .shell{width:calc(100% - 32px)}.atelier-v12.signature-store .nav{grid-template-columns:1fr auto;min-height:62px;padding:0;gap:6px;flex-wrap:nowrap}.atelier-v12.signature-store .nav nav{display:none}.atelier-v12.signature-store .brand{font-size:28px;gap:5px}.atelier-v12 .brand small{font-size:7px}.atelier-v12.signature-store .nav-actions{gap:0}.atelier-v12.signature-store .icon-button,.atelier-v12.signature-store .bag-button{padding:5px;min-width:32px}.atelier-v12 .bag-button span{display:none}.atelier-v12.signature-store .hero.campaign-hero{grid-template-columns:1fr}.atelier-v12 .hero-film{grid-row:1;grid-column:1}.atelier-v12 .hero-copy{grid-row:2;grid-column:1;padding:26px 20px 30px}.atelier-v12 .hero-copy h1{font-size:56px;margin:13px 0 9px}.atelier-v12 .hero-copy h1 br{display:none}.atelier-v12 .hero-actions{width:100%;display:grid;grid-template-columns:1fr 1fr;margin-top:18px}.atelier-v12 .film-toggle{top:10px;bottom:auto}.atelier-v12.signature-store .xmas-announcement{font-size:10px;gap:5px;padding:8px}.atelier-v12 .xmas-announcement>span{display:none}.atelier-v12 .signature-perks .benefits{padding:10px 0}.atelier-v12 .benefits>div{padding:0 4px;gap:4px}.atelier-v12 .benefits strong{font-size:10px}.atelier-v12 .benefits small{font-size:9px}.atelier-v12.signature-store .collection-nav{padding-top:34px}.atelier-v12 .collection-grid{gap:12px}.atelier-v12 .collection-label{padding:10px 0;gap:4px}.atelier-v12 .collection-label>span:first-child{font-size:8px;letter-spacing:.5px}.atelier-v12 .collection-label strong{font-size:25px}.atelier-v12 .collection-label small{font-size:11px}.atelier-v12 .collection-arrow{font-size:17px}.atelier-v12 .collection-heading,.atelier-v12 .section-heading{flex-direction:row;align-items:end;gap:8px}.atelier-v12 .collection-heading h2,.atelier-v12 .section-heading h2{font-size:37px}.atelier-v12 .signature-link,.atelier-v12 .text-link{font-size:11px}.atelier-v12 .shop-tools{display:block}.atelier-v12 .filters{flex-wrap:nowrap;overflow:auto;gap:16px;scrollbar-width:none}.atelier-v12 .chip{white-space:nowrap;font-size:12px}.atelier-v12 .search-wrap{display:grid;grid-template-columns:1fr .9fr;gap:7px;margin-top:10px}.atelier-v12 #search,.atelier-v12 #sort{width:100%;font-size:12px}.atelier-v12.signature-store .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 12px}.atelier-v12 .product-copy h3{font-size:14px}.atelier-v12 .price{font-size:15px}.atelier-v12 .price-row{align-items:start;gap:4px;padding-bottom:8px}.atelier-v12.signature-store .mini{font-size:11px;min-height:32px}.atelier-v12 .stock{font-size:10px}.atelier-v12.signature-store .product .tag{font-size:8px;left:5px;top:6px}.atelier-v12 .wish{width:31px;height:31px;right:5px;top:5px}.atelier-v12.signature-store .gift-home,.atelier-v12.signature-store .brand-banner,.atelier-v12 .atelier-offers,.atelier-v12 .faq,.atelier-v12 .gift-layout{grid-template-columns:1fr;gap:0}.atelier-v12.signature-store .gift-home-art{min-height:215px}.atelier-v12.signature-store .gift-home{margin-bottom:35px}.atelier-v12 .atelier-offers{gap:15px;margin-bottom:36px}.atelier-v12 .banner-copy{padding:25px}.atelier-v12 .faq{gap:25px}.atelier-v12 .signature-goodbye-inner{grid-template-columns:1fr auto;gap:12px}.atelier-v12 .signature-goodbye-inner .button{grid-column:1/-1;justify-self:start}.atelier-v12 .signature-goodbye img{width:65px}.atelier-v12.signature-store footer{padding-bottom:calc(82px + env(safe-area-inset-bottom))}.atelier-v12 .mobile-dock{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:var(--a-paper);border-top:1px solid var(--a-rule);padding:7px 0 calc(7px + env(safe-area-inset-bottom));box-shadow:none}.atelier-v12 .mobile-dock a,.atelier-v12 .mobile-dock button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;background:none;border:0;font-size:10px;font-weight:500;color:var(--a-ink);min-height:40px}.atelier-v12 .mobile-dock svg{width:21px;height:21px}.atelier-v12 .mobile-dock b{font-size:10px;color:var(--a-accent)}.atelier-v12 .float-chat{bottom:calc(69px + env(safe-area-inset-bottom))}.atelier-v12 .toast{bottom:calc(75px + env(safe-area-inset-bottom))}.atelier-v12.signature-store #productDialog{padding:19px;width:calc(100% - 20px)}.atelier-v12 .detail-grid,.atelier-v12.signature-store .mp-phone-detail{grid-template-columns:1fr;gap:16px}.atelier-v12 .detail-image,.atelier-v12.signature-store .mp-phone-detail .detail-image{max-height:270px}.atelier-v12 .gift-layout{gap:25px}.atelier-v12 .gift-side{padding:18px}.atelier-v12 .co-summary-side{box-shadow:none!important}.atelier-v12.signature-admin .admin-form{padding:14px}.atelier-admin-nav{gap:13px}.atelier-v12 .gift-header .gift-brand{font-size:25px}}
+@media(max-width:360px){.atelier-v12 .hero-copy h1{font-size:45px}.atelier-v12 .collection-label strong{font-size:22px}.atelier-v12.signature-store .nav-actions #wishBtn{display:none}.atelier-v12 .hero-actions .button{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.atelier-v12 *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
